@@ -68,4 +68,3 @@ Prepublish punch list:
 1. fix all qa.html errors including broken links
 1. push repo to GitHub - check for any rendering errors there
 1. Contact Publisher and coordinate with them
-

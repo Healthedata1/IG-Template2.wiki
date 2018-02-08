@@ -4,6 +4,7 @@ Prepublish punch list:
 1.  make sure publisher, contacts and jurisdiction are all aligned in conformance resources
 
     e.g.,
+~~~
         <publisher value="HL7 US Realm Steering Committee"/>
         <contact>
           <telecom>
@@ -18,6 +19,7 @@ Prepublish punch list:
              <display value="United States"/>
            </coding>
          </jurisdiction>
+~~~
 
 1.  Update Title
 
